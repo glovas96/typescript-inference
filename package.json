@@ -1,0 +1,11 @@
+{
+  "name": "typescript-inference",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "4.3.5"
+  }
+}
